@@ -158,7 +158,7 @@ xfreerdp /v:<machine_name> /u:<username> /p:<password>
 ## RUNAS in Powershell
 ```powershell
 $username = "BART\Administrator"
-$password = "3130438f31186fbaf962f407711faddb"
+$password = "password"
 $secstr = New-Object -TypeName System.Security.SecureString
 $password.ToCharArray() | ForEach-Object {$secstr.AppendChar($_)}
 $cred = new-object -typename System.Management.Automation.PSCredential -argumentlist $username, $secstr

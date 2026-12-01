@@ -1,5 +1,3 @@
-# Using GPG to verify a package signature
-
 A checksum (`sha256sum`) only proves that a file was **not corrupted**. If an attacker can replace the file, they can replace the checksum too.
 A GPG signature also proves **who published it**: only the holder of the private key can produce a signature that matches the public key.
 
@@ -60,6 +58,9 @@ gpg --verify SHA256SUMS.sign SHA256SUMS
 
 # 2. Check that the downloaded file matches the list
 sha256sum --check --ignore-missing SHA256SUMS
+
+# Remove a key from GPG DB
+gpg --delete-key <key_id>
 ```
 
 ## 4. Read the result

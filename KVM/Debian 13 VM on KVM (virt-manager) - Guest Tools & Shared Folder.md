@@ -7,10 +7,10 @@ sudo apt install qemu-guest-agent spice-vdagent
 sudo systemctl enable --now qemu-guest-agent
 ```
 
-| Package            | Provides                                                       |
-| ------------------ | -------------------------------------------------------------- |
-| `qemu-guest-agent` | Clean shutdown, consistent snapshots, guest IP shown on host   |
-| `spice-vdagent`    | Shared clipboard, auto display resize (re-login after install) |
+| Package            | Provides                                                       |     |
+| ------------------ | -------------------------------------------------------------- | --- |
+| `qemu-guest-agent` | Clean shutdown, consistent snapshots, guest IP shown on host   |     |
+| `spice-vdagent`    | Shared clipboard, auto display resize (re-login after install) |     |
 
 **Required VM hardware** (usually present by default):
 - Channel `org.qemu.guest_agent.0` (unix)
